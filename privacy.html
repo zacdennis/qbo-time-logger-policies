@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Privacy Policy &mdash; QBO Time Logger</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1.5rem; line-height: 1.6; color: #222; }
+  h1 { margin-bottom: 0.25rem; }
+  .meta { color: #666; margin-top: 0; }
+  h2 { margin-top: 2rem; }
+  a { color: #0a58ca; }
+</style>
+</head>
+<body>
+<p><a href="index.html">&larr; Back</a></p>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: May 5, 2026</p>
+
+<p>"QBO Time Logger" ("the Software") is a personal-use command-line tool that connects to QuickBooks Online to record time entries on behalf of a single user. This policy describes what data the Software handles.</p>
+
+<h2>1. Who runs the Software</h2>
+<p>The Software runs entirely on the user's own computer. There is no hosted server, no shared backend, and no service operator. The user is the sole controller of all data the Software touches.</p>
+
+<h2>2. Data the Software accesses</h2>
+<p>When authorized via OAuth, the Software accesses the following from the user's QuickBooks Online company:</p>
+<ul>
+  <li>Customers and projects (names and identifiers)</li>
+  <li>Employees and vendors (names and identifiers)</li>
+  <li>Service items (names and identifiers)</li>
+  <li>Time activities (read and write)</li>
+</ul>
+<p>The Software does not access bank accounts, payroll detail beyond employee names, customer financial records, or any data outside the scope listed above.</p>
+
+<h2>3. How data is stored</h2>
+<p>The Software stores two files on the user's local machine:</p>
+<ul>
+  <li>An OAuth refresh token, used to maintain authorized access to QuickBooks Online.</li>
+  <li>A local cache of customer, employee, vendor, and service-item names and identifiers, used to map plain-language time descriptions to QuickBooks Online records.</li>
+</ul>
+<p>Both files are written to the user's local project directory and are not transmitted to any third party.</p>
+
+<h2>4. Data sharing</h2>
+<p>The Software does not share, sell, or transmit data to any party other than QuickBooks Online (Intuit) for the purpose of fulfilling the user's explicit time-entry requests. There are no analytics, telemetry, or tracking of any kind.</p>
+
+<h2>5. Third-party services</h2>
+<p>The Software communicates only with the QuickBooks Online API endpoints operated by Intuit. Use of those endpoints is governed by Intuit's own terms and privacy policies.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>The user can delete all locally stored data at any time by removing the credentials and cache files from the project directory. The user can additionally revoke the Software's access from within QuickBooks Online at My Apps &rarr; Connected Apps.</p>
+
+<h2>7. Contact</h2>
+<p><a href="mailto:zac.dennis@gmail.com">zac.dennis@gmail.com</a></p>
+</body>
+</html>
